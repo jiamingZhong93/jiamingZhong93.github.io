@@ -52,8 +52,11 @@
   });
   // Capture avoids the legacy theme's jQuery smoothScroll handler (-20px).
   nav.addEventListener('click', event => {
-    const item = sections.find(item => item.link === event.target.closest('a'));
-    if (!item || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest('a');
+    const item = sections.find(item => item.link === link);
+    // Direct files such as the CV keep normal browser navigation.
+    if (!item) { if (link && nav.contains(link)) close(); return; }
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault(); event.stopPropagation();
     close();
     if (compact.matches) toggle.focus({ preventScroll: true });

@@ -1,0 +1,27 @@
+<div class="teaching-layout">
+<div class="career-list teaching-list">
+{% for item in site.data.career.teaching %}{% if item.enabled != false %}
+<article>
+<p class="career-date">{{ item.dates }}</p>
+<div>
+<h3 data-zh="{{ item.organization_zh | default: item.organization | escape }}">{{ item.organization | escape }}</h3>
+{% if item.course %}
+<p class="teaching-course" data-zh="{{ item.course_zh | default: item.course | escape }}">{{ item.course | escape }}</p>
+<p class="teaching-lecture"><span data-zh="{{ item.role_zh | default: item.role | escape }}">{{ item.role | escape }}</span><span aria-hidden="true"> · </span><span data-zh="{{ item.lecture_zh | default: item.lecture | escape }}">{{ item.lecture | escape }}</span></p>
+{% else %}
+<p data-zh="{{ item.role_zh | default: item.role | escape }}">{{ item.role | escape }}</p>
+{% endif %}
+</div>
+</article>
+{% endif %}{% endfor %}
+</div>
+{% assign teaching_photo = site.data.career.teaching_photo %}
+{% if teaching_photo.image %}
+<figure class="teaching-photo">
+<a href="{{ site.baseurl }}{{ teaching_photo.image | escape }}" class="media-link image-popup" aria-label="View classroom photo" data-zh-aria-label="查看课堂照片">
+<img src="{{ site.baseurl }}{{ teaching_photo.image | escape }}" width="{{ teaching_photo.width }}" height="{{ teaching_photo.height }}" loading="lazy" alt="{{ teaching_photo.alt | escape }}" data-zh-alt="{{ teaching_photo.alt_zh | default: teaching_photo.alt | escape }}">
+</a>
+<figcaption data-zh="{{ teaching_photo.caption_zh | default: teaching_photo.caption | escape }}">{{ teaching_photo.caption | escape }}</figcaption>
+</figure>
+{% endif %}
+</div>

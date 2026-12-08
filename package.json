@@ -6,7 +6,10 @@
   "engines": { "node": ">=20.19.0" },
   "scripts": {
     "preview": "node scripts/preview.cjs",
-    "build:preview": "node scripts/preview.cjs --build"
+    "build:preview": "node scripts/preview.cjs --build",
+    "cv:export": "node scripts/export-cv.cjs",
+    "cv:build": "node scripts/build-cv.cjs",
+    "cv:test": "node scripts/test-cv-publications.cjs"
   },
   "dependencies": {
     "liquidjs": "10.29.0",

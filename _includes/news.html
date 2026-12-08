@@ -1,0 +1,26 @@
+{% assign news_items = site.data.news %}
+{% assign news_count = 0 %}
+{% for item in news_items %}{% if item.enabled != false %}{% assign news_count = news_count | plus: 1 %}{% endif %}{% endfor %}
+{% if news_count > 0 %}
+<section id="news" class="profile-section news-section" aria-labelledby="news-label">
+<div class="news-header">
+<h2 class="section-label" id="news-label" data-zh="近期动态">NEWS</h2>
+<div class="news-controls" hidden>
+<button type="button" class="news-arrow" data-news-previous aria-controls="news-pages" aria-label="Newer updates" data-zh-aria-label="查看较新动态" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+<span class="news-count" aria-hidden="true"></span>
+<button type="button" class="news-arrow" data-news-next aria-controls="news-pages" aria-label="Older updates" data-zh-aria-label="查看更早动态"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+</div>
+</div>
+<div id="news-pages" class="news-pages" tabindex="0" role="region" aria-label="Recent news. Swipe left or use the arrow keys for earlier updates." data-zh-aria-label="近期动态。向左滑动或使用左右方向键查看更早动态。">
+{% assign visible_count = 0 %}
+{% for item in news_items %}{% if item.enabled != false %}
+{% assign news_remainder = visible_count | modulo: 3 %}
+{% if news_remainder == 0 %}{% if visible_count > 0 %}</ul>{% endif %}<ul class="news-page">{% endif %}
+<li class="news-item"><time datetime="{{ item.date | escape }}">{{ item.date }}</time>{% if item.url %}<a class="news-text" href="{{ item.url | escape }}" data-zh="{{ item.text_zh | default: item.text | escape }}">{{ item.text | escape }}</a>{% else %}<span class="news-text" data-zh="{{ item.text_zh | default: item.text | escape }}">{{ item.text | escape }}</span>{% endif %}</li>
+{% assign visible_count = visible_count | plus: 1 %}
+{% endif %}{% endfor %}
+</ul>
+</div>
+<span class="news-status visually-hidden" role="status" aria-live="polite" aria-atomic="true"></span>
+</section>
+{% endif %}

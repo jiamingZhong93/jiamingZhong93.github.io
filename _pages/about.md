@@ -44,6 +44,8 @@ redirect_from: ["/about/", "/about.html"]
 </div>
 </section>
 
+{% include news.html %}
+
 <section id="research" class="profile-section" aria-labelledby="research-label">
 <h2 class="section-label" id="research-label" data-zh="01 / 研究">01 / RESEARCH</h2>
 {% include research-projects.html %}
@@ -63,7 +65,7 @@ redirect_from: ["/about/", "/about.html"]
 
 <section id="teaching" class="profile-section compact-section" aria-labelledby="teaching-label">
 <h2 class="section-label" id="teaching-label" data-zh="04 / 教学经历">04 / TEACHING</h2>
-<div class="career-list">{% for item in site.data.career.teaching %}{% if item.enabled != false %}<article><p class="career-date">{{ item.dates }}</p><div><h3 data-zh="{{ item.organization_zh | default: item.organization | escape }}">{{ item.organization }}</h3><p data-zh="{{ item.role_zh | default: item.role | escape }}">{{ item.role }}</p></div></article>{% endif %}{% endfor %}</div>
+{% include teaching.html %}
 </section>
 
 <section id="experience" class="profile-section compact-section" aria-labelledby="experience-label">

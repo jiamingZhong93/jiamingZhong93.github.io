@@ -4,6 +4,8 @@ Personal academic homepage for research in trustworthy Physical AI, with English
 
 [Live homepage](https://jiamingzhong.world/) · [English maintenance guide](docs/maintenance-en.md) · [中文维护指南](docs/README-zh.md)
 
+[Website CV: LaTeX, Overleaf and updates](docs/cv-workflow.md)
+
 ## Everyday workflow
 
 1. **Preview locally:** install Node.js 20.19+ with npm, then run `preview.cmd` on Windows or `bash preview.sh` on Ubuntu. Open the address printed in the terminal, normally [localhost:4000](http://127.0.0.1:4000/). Saving files refreshes the preview.

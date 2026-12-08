@@ -1,0 +1,17 @@
+# Optional editorial annotations only. Publication facts come exclusively from
+# publications.bib; do not copy titles, dates, venues or authors into this file.
+
+# Scholar exports the Waterloo dissertation as @article without a journal.
+zhong2025learning:
+  type: thesis
+
+# Contribution markers already confirmed in the homepage's maintained records.
+cui2023drivellm:
+  coFirstAuthors:
+    - "Cui, Yaodong"
+    - "Huang, Shucheng"
+    - "Zhong, Jiaming"
+
+lu2025review:
+  correspondingAuthors:
+    - "Zhong, Jiaming"

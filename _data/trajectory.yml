@@ -113,11 +113,11 @@ phases:
     title_zh: 自主操作
     steps:
       - id: physical AGI
-        title: Multimodal VLA/WAM
-        title_zh: 多模态 VLA/WAM
+        title: Latent World Model
+        title_zh: 潜在空间世界模型
       - id: latent-space representation
-        title: Generalization & scaling
-        title_zh: 泛化与规模扩展
+        title: VLM/VLA generalization
+        title_zh: VLM/VLA 泛化
       - id: manipulation-world-models
-        title: AV + arm (XLeRobot)
-        title_zh: 移动底盘+机械臂
+        title: mobile manipulation
+        title_zh: 移动操作

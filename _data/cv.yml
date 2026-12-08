@@ -1,0 +1,134 @@
+# Manually maintained CV content. Builds read this file but never rewrite it.
+# Initial experience/education/teaching copied from the website; added sections from CV V1.
+# Publications come only from cv/publications.bib; no website publication list is read.
+# Use enabled: false on an entry to hide it. Edit cv/main.tex for layout.
+profile:
+  name: Jiaming Zhong
+  email: jiaming.zhong@uwaterloo.ca
+  affiliation: University of Waterloo
+  website: https://jiamingzhong.world
+  scholar: https://scholar.google.com/citations?user=kSAQtOoAAAAJ
+research_vision:
+  title: Trustworthy Physical AI
+  learning: Data-driven learning
+  prior: Model-based prior
+  methods: Learning-based control; LLM-enabled explainable decision-making; VLM-guided world-model control.
+research_interests: Intelligent transportation and logistics, mobile manipulation, mining autonomy, off-road agriculture, etc.
+experience:
+  - title: Postdoctoral Fellow
+    dates: Oct 2026 – present
+    detail: University of Waterloo
+  - title: Associate Research Officer
+    dates: Jun 2025 – Sep 2026
+    detail: National Research Council Canada
+  - title: Postdoc · Autonomous Mobile Robot Lead
+    dates: Feb 2025 – Jun 2025
+    detail: University of Waterloo / Reel-In Robotics
+  - title: Co-founder & Planning-Control Team Lead
+    dates: Dec 2021 – Aug 2023
+    detail: LoopX
+  - title: Senior Software Engineer
+    dates: Aug 2020 – Jun 2021
+    detail: NIO
+  - title: Software Engineer & Software Product Manager
+    dates: May 2017 – Jul 2020
+    detail: SAIC Motor
+education:
+  - title: Ph.D., Mechanical Engineering
+    dates: 2021–2025
+    detail: University of Waterloo
+    note: "Ph.D. supervisors: Amir Khajepour and Yash Vardhan Pant."
+  - title: M.Sc., Mechanical Engineering
+    dates: 2014–2017
+    detail: Beijing Institute of Technology
+  - title: B.Sc., Vehicle Engineering
+    dates: 2010–2014
+    detail: Beijing Institute of Technology
+teaching:
+  - title: "MTE 484: Digital Control Applications"
+    dates: Dec 2026
+    detail: University of Waterloo
+    note: "Guest lecture: Learning-based and Distributed Model Predictive Control"
+  - title: "ME 5833: Automotive Technologies"
+    dates: "2026"
+    detail: University of New Brunswick
+    note: "Guest lecture: Full-stack autonomous driving"
+  - title: "ME 780: Vehicle Dynamics, Control & Automated Driving"
+    dates: "2023"
+    detail: University of Waterloo
+    note: "Guest lecture: MPC, navigation & planning"
+  - title: Teaching Assistant Training
+    dates: "2023"
+    detail: University of Waterloo
+    note: Certified by the ExpecTAtions workshop for the Teaching Assistant eligibility.
+mentoring:
+  enabled: false
+  institution: University of Waterloo
+  departments: "MME: Mechanical and Mechatronics Engineering; ECE: Electrical and Computer Engineering."
+  students:
+    - name: Yufeng Yang
+      degree: Ph.D.
+      department: MME
+      partner: NRC
+      dates: 2024–present
+    - name: Alireza Esfandbod
+      degree: Ph.D.
+      department: MME
+      partner: NRC
+      dates: 2023–present
+    - name: Changye Ma
+      degree: Ph.D.
+      department: MME
+      dates: 2024–2025
+    - name: Leroy D’Souza
+      degree: Ph.D.
+      department: ECE
+      dates: 2023–2025
+    - name: Yiren Xu
+      degree: Ph.D.
+      department: MME
+      dates: "2025"
+    - name: Prajwal Thakur
+      degree: Master’s
+      department: ECE
+      dates: 2023–2024
+    - name: Tony Zhao
+      degree: Master’s
+      department: ECE
+      dates: 2023–2024
+funding_proposals:
+  - title: Natural Resources Canada (NRCan)
+    dates: "2025"
+    detail: Artificial Intelligence for Canadian Energy Innovation.
+  - title: Mitacs Accelerate Program
+    dates: "2025"
+    detail: Learning-based Throughput Optimization of CableBot Warehousing.
+  - title: NSERC Alliance Grants
+    dates: "2024"
+    detail: Modular Autonomous Robotic Platform (MARP) for Farming Autonomy.
+  - title: OCI TalentEdge Internship Program (TIP)
+    dates: "2024"
+    detail: Vehicle Motion Planning and Control for Collision Avoidance.
+awards:
+  - title: Graduate Research Studentship
+    dates: 2021–2024
+    detail: University of Waterloo
+  - title: International Doctoral Student Award
+    dates: 2021–2024
+    detail: University of Waterloo
+services:
+  reviewing:
+    - IEEE International Conference on Robotics and Automation (ICRA)
+    - IEEE Transactions on Intelligent Transportation Systems (T-ITS)
+    - IEEE Transactions on Industrial Electronics
+    - IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+    - IEEE International Conference on Intelligent Transportation Systems (ITSC)
+    - Robotics and Automation Letters (RA-L)
+    - Control Systems Letters (L-CSS)
+    - "Transportation Research Part D: Transport and Environment"
+    - IEEE Sensors
+    - IEEE Conference on Control Technology and Applications (CCTA)
+    - American Control Conference (ACC)
+    - Indian Control Conference (ICC)
+    - Journal of Artificial Intelligence Research
+    - International Association for Vehicle System Dynamics (IAVSD)

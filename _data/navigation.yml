@@ -2,6 +2,9 @@ main:
   - title: Home
     title_zh: 主页
     url: "/#home"
+  - title: "News"
+    title_zh: "动态"
+    url: "/#news"
   - title: "Research"
     title_zh: "研究"
     url: "/#research"
@@ -20,3 +23,7 @@ main:
   - title: "Education"
     title_zh: "教育经历"
     url: "/#education"
+  - title: "CV"
+    title_zh: "简历"
+    url: "/files/CV_JiamingZhong.pdf"
+    new_tab: true

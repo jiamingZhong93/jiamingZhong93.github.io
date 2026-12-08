@@ -1,19 +1,39 @@
 # Teaching and experience verified against CV_JiamingZhong.pdf.
 teaching:
+  # Guest lectures use separate course and lecture lines; other entries use role.
+  - dates: "2026"
+    enabled: true
+    organization: University of Waterloo
+    organization_zh: 滑铁卢大学
+    url: https://uwaterloo.ca/
+    role: "Guest lecture"
+    role_zh: "客座授课"
+    course: "MTE 484: Digital Control Applications"
+    course_zh: "MTE 484：数字控制应用"
+    lecture: "Learning-based and Distributed Model Predictive Control"
+    lecture_zh: "学习型与分布式模型预测控制"
   - dates: "2026"
     enabled: true
     organization: University of New Brunswick
     url: https://www.unb.ca/
-    role: "Guest lecturer · ME 5833: Automotive Technologies — full-stack autonomous driving"
+    role: "Guest lecture"
+    course: "ME 5833: Automotive Technologies"
+    lecture: "Full-stack autonomous driving"
     organization_zh: 新不伦瑞克大学
-    role_zh: "客座授课 · ME 5833：汽车技术 — 自动驾驶全栈技术"
+    role_zh: "客座授课"
+    course_zh: "ME 5833：汽车技术"
+    lecture_zh: "自动驾驶全栈技术"
   - dates: "2023"
     enabled: true
     organization: University of Waterloo
     url: https://uwaterloo.ca/
-    role: "Guest lecturer · ME 780: Vehicle Dynamics, Control & Automated Driving — MPC, navigation & planning"
+    role: "Guest lecture"
+    course: "ME 780: Vehicle Dynamics, Control & Automated Driving"
+    lecture: "MPC, navigation & planning"
     organization_zh: 滑铁卢大学
-    role_zh: "客座授课 · ME 780：车辆动力学、控制与自动驾驶 — 模型预测控制、导航与规划"
+    role_zh: "客座授课"
+    course_zh: "ME 780：车辆动力学、控制与自动驾驶"
+    lecture_zh: "模型预测控制、导航与规划"
   - dates: "2023"
     enabled: true
     organization: University of Waterloo
@@ -21,6 +41,14 @@ teaching:
     role: "Certified by the ExpecTAtions workshop for the Teaching Assistant eligibility."
     organization_zh: 滑铁卢大学
     role_zh: "完成 ExpecTAtions 工作坊培训，获得教学助理资格认证。"
+teaching_photo:
+  image: /images/teaching/classroom.webp
+  width: 1600
+  height: 1200
+  alt: "Jiaming Zhong with students in a university classroom"
+  alt_zh: "钟嘉鸣与学生在大学课堂的合影"
+  caption: "In the classroom"
+  caption_zh: "课堂一刻"
 experience:
   - dates: Oct 2026 – present
     organization: University of Waterloo

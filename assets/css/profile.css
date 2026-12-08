@@ -44,7 +44,7 @@ a:focus-visible, button:focus-visible, select:focus-visible { outline: 3px solid
 .masthead__inner-wrap { max-width: 1240px; padding: .85rem 2rem; font-family: inherit; }
 .masthead__menu { display: flex; align-items: center; gap: 1rem; }
 .profile-nav { position: relative; flex: 1; min-width: 0; }
-.profile-nav__links { display: flex; align-items: center; gap: 1.7rem; margin: 0; padding: 0; list-style: none; }
+.profile-nav__links { display: flex; align-items: center; gap: clamp(.65rem,1.6vw,1.7rem); margin: 0; padding: 0; list-style: none; }
 .profile-nav__links li { margin: 0; padding: 0; }
 .profile-nav__links a { display: block; padding: .5rem 0; font-size: .82rem; color: var(--muted); white-space: nowrap; }
 .profile-nav__links a[aria-current] { color: var(--ink); font-weight: 650; }
@@ -107,6 +107,34 @@ html:not([lang="zh-CN"]) .vision-points, html:not([lang="zh-CN"]) .trajectory-ap
 .profile-section { padding-top: 3.1rem; }
 .page__content .section-label { font-family: inherit; font-size: .8rem; font-weight: 700; letter-spacing: .14em; color: var(--accent); line-height: 1.5; margin: 0 0 1.2rem; padding: 0; border: 0; }
 html[lang="zh-CN"] .section-label { letter-spacing: .08em; }
+/* Three compact news bullets per swipe, without adding another card or panel. */
+.news-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .8rem; }
+.page__content .news-header .section-label { margin: 0; }
+.news-controls { display: flex; align-items: center; gap: .45rem; }
+.news-controls[hidden] { display: none; }
+.news-count { color: var(--muted); font-size: .65rem; font-variant-numeric: tabular-nums; }
+.news-arrow { display: grid; place-items: center; width: 26px; height: 26px; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: transparent; color: var(--accent); cursor: pointer; }
+.news-arrow:hover:enabled { background: var(--soft); }
+.news-arrow:disabled { opacity: .35; cursor: default; }
+.news-arrow svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.news-pages { display: flex; width: 100%; min-width: 0; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; touch-action: pan-x pan-y pinch-zoom; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.news-pages::-webkit-scrollbar { display: none; }
+.page__content .news-page { flex: 0 0 100%; box-sizing: border-box; display: flex; flex-direction: column; gap: .5rem; min-width: 0; margin: 0; padding: .85rem 0; list-style: none; scroll-snap-align: start; scroll-snap-stop: always; }
+.page__content .news-item { position: relative; display: grid; grid-template-columns: 7ch minmax(0, 1fr); align-items: baseline; column-gap: .7rem; min-width: 0; margin: 0; padding: 0 0 0 .9rem; font-size: 1rem; line-height: 1.65; }
+.news-item::before { content: ""; position: absolute; left: .1rem; top: .7em; width: 3px; height: 3px; border-radius: 50%; background: var(--accent); opacity: .7; }
+.news-item time { color: var(--muted); font-size: 1rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.news-text, .news-text:visited { display: block; min-width: 0; white-space: normal; overflow-wrap: anywhere; color: var(--ink); }
+.news-item a:hover { color: var(--accent); }
+.news-pages:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+@media (max-width: 800px) {
+  .page__content .news-item { column-gap: .5rem; }
+}
+@media (max-width: 480px) {
+  /* Let continuation lines use the date column's space on narrow screens. */
+  .page__content .news-item { display: block; }
+  .news-item time { margin-right: .5rem; }
+  .news-item .news-text { display: inline; }
+}
 .research-vision { container-type: inline-size; margin: .75rem 0; }
 /* A display equation: content-sized terms and mathematical spacing, without a panel. */
 .vision-equation { display: grid; grid-template-columns: repeat(5,max-content); grid-template-areas: "result equals learning plus prior"; justify-content: center; align-items: baseline; gap: .4em; text-align: center; color: #345db3; font-family: inherit; font-size: 1.12rem; font-weight: 700; letter-spacing: -.02em; line-height: 1.5; }
@@ -217,6 +245,18 @@ html[lang="zh-CN"] .career-date { white-space: nowrap; }
 .career-list h3 { font-size: .87rem; line-height: 1.5; margin: 0 0 .1rem; font-weight: 600; }
 .career-list h3 a { color: var(--ink); }
 .career-list article div > p { font-size: .875rem; line-height: 1.55; color: var(--muted); margin: 0; }
+/* One shared classroom image complements the whole teaching record. */
+.teaching-layout { display: grid; grid-template-columns: minmax(0,1fr); gap: 1rem 1.5rem; align-items: center; }
+.teaching-list { min-width: 0; }
+.career-list article div > .teaching-course { color: var(--ink); font-weight: 500; }
+.career-list article div > .teaching-lecture { margin-top: .12rem; }
+.teaching-photo { display: block; width: min(100%, 280px); margin: .25rem 0 0; justify-self: center; }
+.teaching-photo img { display: block; width: 100%; height: auto; margin: 0; border-radius: 4px; }
+.teaching-photo figcaption { margin-top: .45rem; font: inherit; font-size: .75rem; color: var(--muted); text-align: center; }
+@media (min-width: 1150px) {
+  .teaching-layout { grid-template-columns: minmax(0,1fr) 240px; }
+  .teaching-photo { width: 100%; margin-top: 0; }
+}
 .profile-footer { display: flex; justify-content: space-between; gap: 1rem; padding: 2rem 0; color: var(--muted); font-size: .68rem; }
 .profile-footer a { color: var(--muted); }
 .skip-link { position: fixed; top: -80px; left: 16px; z-index: 100; background: white; padding: .7rem; }
