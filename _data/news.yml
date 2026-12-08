@@ -5,13 +5,13 @@
 # 按文件顺序显示，请把新动态放在前面；同月动态也保持此顺序。
 # 每页三条；enabled: false 隐藏，url 可省略。当前四条均不使用链接。
 - date: "2026-12"
-  text: "Guest lecture on MPC in course MTE 484!"
-  text_zh: "MTE 484 客座授课：交流 MPC 方法！"
+  text: "Guest lecture on Learning-based MPC in course MTE 484!"
+  text_zh: "MTE 484 客座授课：交流学习型 MPC！"
 - date: "2026-10"
   text: "New Waterloo Postdoc in Trustworthy Physical AI!"
   text_zh: "在滑铁卢任博士后，探索可信物理智能！"
 - date: "2025-06"
-  text: "Joined NRC to explore imitation and RL control!"
+  text: "NRC: imitation and reinforcement learning control!"
   text_zh: "加入 NRC，探索模仿学习与强化学习控制！"
 - date: "2025-06"
   text: "Earned my Ph.D. at Waterloo. Thanks to everyone!"

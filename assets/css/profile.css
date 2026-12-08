@@ -129,7 +129,7 @@ html[lang="zh-CN"] .section-label { letter-spacing: .08em; }
 .news-item a:hover { color: var(--accent); }
 .news-pages:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
 @media (max-width: 800px) {
-  .page__content .news-item { column-gap: .5rem; }
+  .page__content .news-item { column-gap: .35rem; }
 }
 .research-vision { container-type: inline-size; margin: .75rem 0; }
 /* A display equation: content-sized terms and mathematical spacing, without a panel. */
